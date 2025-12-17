@@ -398,8 +398,8 @@ viz.generate_summary_image(report, "summary.png")
 
 ```bash
 # Clone
-git clone https://github.com/your-org/motion-analysis-lib.git
-cd motion-analysis-lib
+git clone https://github.com/ntduong31/MotionAnalysis.git
+cd MotionAnalysis
 
 # Install
 pip install -r requirements.txt
